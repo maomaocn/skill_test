@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw Feishu Agent Provisioning"
+  short_description: "Create and bind OpenClaw agents with Feishu bots"
+  default_prompt: "Use $openclaw-feishu-agent-provisioning to create a new OpenClaw agent, provision a Feishu bot account, and bind them."
